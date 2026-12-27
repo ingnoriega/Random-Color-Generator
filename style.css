@@ -1,0 +1,55 @@
+.hup {
+  background-color: #f8f8f9;
+  border-color: #0f1216;
+  color: #fff;
+
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  &:hover {
+    background-color: #0056b3;
+  }
+}
+.hdowm {
+  background-color: #f8f8f9;
+  border-color: #0f1216;
+  color: #fff;
+
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  &:hover {
+    background-color: #0056b3;
+  }
+}
+#cont {
+  display: flex;
+}
+#cont2 {
+  padding: 10px 20px;
+
+  background-color: #1bb300;
+  border-color: rgb(14, 17, 16);
+  font-size: 16px;
+  margin: 10px 10px 10px 10px;
+  flex: 3;
+
+  width: 180px;
+}
+#cont3 {
+  flex: 3;
+  padding: 10px 20px;
+
+  background-color: #2d00b3;
+  border-color: rgb(14, 17, 16);
+  font-size: 16px;
+  margin: 10px 10px 10px 10px;
+
+  width: 16px;
+}
+h1 {
+  color: #fff;
+  font-size: 35px;
+  margin: 20px 20px 20px 20px;
+  text-align: center;
+}
